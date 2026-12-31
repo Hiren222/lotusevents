@@ -1,0 +1,8 @@
+{
+  "name": "lotus Event",
+  "description": "lotus Event (लोटस इवेंट) — 5.0★ rated event planner in Durgesh Park, Kalher, Maharashtra. Open 24 hours for birthdays, baby showers, engagements, haldi, mehndi, and custom event decor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
